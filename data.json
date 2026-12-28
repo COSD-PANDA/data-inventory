@@ -7533,13 +7533,6 @@
                     "downloadURL": "https://seshat.datasd.org/stro_licenses/stro_licenses_datasd.csv",
                     "mediaType": "text/csv",
                     "format": "csv"
-                },
-                {
-                    "@type": "dcat:Distribution",
-                    "title": "Tier definitions",
-                    "downloadURL": "https://seshat.datasd.org/stro_licenses/stro_licenses_tier_definitions_datasd.csv",
-                    "mediaType": "text/csv",
-                    "format": "csv"
                 }
             ],
             "identifier": "stro_licenses",
