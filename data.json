@@ -1286,7 +1286,7 @@
                 "fn": "Data & Analytics",
                 "hasEmail": "data@sandiego.gov"
             },
-            "describedBy": "https://seshat.datasd.org/enterprise-system-information/it_sb272_dictionary_datasd.csv",
+            "describedBy": "https://seshat.datasd.org/enterprise_system_information/it_sb272_dictionary_datasd.csv",
             "describedByType": "text/csv",
             "description": "Catalog of City enterprise information technology systems.",
             "distribution": [
